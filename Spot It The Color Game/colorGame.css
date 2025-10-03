@@ -73,3 +73,14 @@ button:hover {
 	color: white;
 	background: steelblue;
 }
+
+body.dark-mode {
+    background-color: #f9eaea;
+    color: #ffffff;
+    
+}
+
+body.dark-mode #stripe {
+    background-color: #1e1e1e;
+
+}

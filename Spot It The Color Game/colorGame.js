@@ -113,3 +113,9 @@ while(arr.length < numSquares){
     return arr;
 }
 
+// Dark mode toggle
+const darkModeToggle = document.getElementById('darkModeToggle');
+
+darkModeToggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark-mode');
+});
